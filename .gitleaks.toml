@@ -1,0 +1,14 @@
+# Gitleaks configuration used by CI (gitleaks/gitleaks-action) and local scans.
+# Only reviewed false positives are allowlisted here; everything else uses the
+# default rules.
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Reviewed false positives"
+# 8deb6c6: the stock NestJS README badge URL with the placeholder token
+# "abc123def456" (file deleted in v1.0.0).
+commits = ["8deb6c64eed0a6f3c83c19f81ce9cefd3bc56eda"]
+# Fixed, non-secret JWT key used only by the test suite.
+paths = ['''server/test/setup-env\.ts''']
