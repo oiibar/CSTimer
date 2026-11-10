@@ -70,7 +70,7 @@
     "@types/express": "^5.0.6",
     "@types/jest": "^29.5.14",
     "@types/ms": "^0.7.34",
-    "@types/node": "^20.17.10",
+    "@types/node": "^26.6.6",
     "@types/nodemailer": "^8.0.2",
     "@types/passport-jwt": "^4.0.1",
     "@types/supertest": "^6.0.2",
